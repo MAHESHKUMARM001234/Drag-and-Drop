@@ -1,0 +1,17 @@
+@use "../base/base.scss";
+
+
+.sidebar{
+    background-color: base.$light-color;
+    // box-shadow: 0 0 10px 5px rgba(226, 226, 226, 0.65);
+    width: 10%;
+    background-color: #f8f9fa;
+    border-right: 2px solid #ccc;
+    height: 97vh;
+    padding: 12px;
+    border-radius: 4px;
+    h1{
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+}
